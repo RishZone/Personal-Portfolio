@@ -40,9 +40,9 @@ export const jobs = [
   }];
 
 export const helpIdeas = [
-  { h: "Spotting driver hesitation", d: "I see an open chance to add more to your analysis using just video, with no pulse data or extra sensors. I can use my OpenCV and video processing work to detect things like eye movement, hesitation and slow reactions, and keep it fast so it doesn't slow the system down.", e: "I have built real-time video processing with OpenCV in my lane detection project. Happy to explain more on a call." },
+  { h: "Spotting driver hesitation", d: "An idea: pick up signs like hesitation or slow reactions from video alone, with no extra sensors, and keep it fast.", e: "I have worked on real-time video processing with OpenCV in my lane detection project. Happy to explain more on a call." },
+  { h: "Simulation data pipelines", d: "I can clean and organize the data from simulator sessions so it is ready for scoring and analysis.", e: "I did similar work on large datasets in my internship." },
   { h: "Driver-behaviour models", d: "I can build models that help score driver skill and risk from session data.", e: "I built prediction and classification models in my internship." },
   { h: "Fast, light algorithms", d: "I can write algorithms that process driver data quickly without using too much memory.", e: "I practice data structures and algorithms regularly on LeetCode." },
-  { h: "Spotting driver hesitation", d: "An idea: pick up signs like hesitation or slow reactions from video alone, with no extra sensors, and keep it fast.", e: "I have worked on real-time video processing with OpenCV in my lane detection project. Happy to explain more on a call." },
   { h: "Backend and dashboards", d: "I can build the APIs and dashboards that show results to instructors and fleets.", e: "I work with FastAPI, Django and React." },
 ];
