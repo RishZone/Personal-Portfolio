@@ -40,10 +40,9 @@ export const jobs = [
   }];
 
 export const helpIdeas = [
-  { h: "Simulation data pipelines", d: "Clean, structure and visualize session data from simulators so it is ready for scoring and analysis.", e: "Evidence: data preprocessing, cleaning and visualization on large datasets (+30% processing efficiency), Python and SQL." },
-  { h: "Driver-behaviour models", d: "Prediction and classification models on session data, for example to support skill and risk scoring.", e: "Evidence: ML models for prediction and classification during my AI/ML internship." },
-  { h: "Time- and space-efficient algorithms", d: "Efficient algorithms for processing streams of telemetry so results stay reliable at scale and in real-world conditions.", e: "Evidence: DSA, algorithm design and regular LeetCode practice." },
-  { h: "Lane-keeping analysis", d: "Extend my lane detection work to measure lane position and departures, and compare simulator signals with real-world footage.", e: "Evidence: Lane Detection System (OpenCV, about 92% detection accuracy)." },
-  { h: "AI feedback for trainees", d: "Turn scores into clear, personalised feedback and training suggestions with LLM and agent workflows.", e: "Evidence: AI Career Pilot (LangGraph) and the AI chatbot I built at SoftSynth." },
-  { h: "Backend and dashboards", d: "FastAPI services and React dashboards that present results to instructors, fleets and recruiters.", e: "Evidence: FastAPI, Django and React work on production-style apps." },
+  { h: "Spotting driver hesitation", d: "I see an open chance to add more to your analysis using just video, with no pulse data or extra sensors. I can use my OpenCV and video processing work to detect things like eye movement, hesitation and slow reactions, and keep it fast so it doesn't slow the system down.", e: "I have built real-time video processing with OpenCV in my lane detection project. Happy to explain more on a call." },
+  { h: "Driver-behaviour models", d: "I can build models that help score driver skill and risk from session data.", e: "I built prediction and classification models in my internship." },
+  { h: "Fast, light algorithms", d: "I can write algorithms that process driver data quickly without using too much memory.", e: "I practice data structures and algorithms regularly on LeetCode." },
+  { h: "Spotting driver hesitation", d: "An idea: pick up signs like hesitation or slow reactions from video alone, with no extra sensors, and keep it fast.", e: "I have worked on real-time video processing with OpenCV in my lane detection project. Happy to explain more on a call." },
+  { h: "Backend and dashboards", d: "I can build the APIs and dashboards that show results to instructors and fleets.", e: "I work with FastAPI, Django and React." },
 ];
