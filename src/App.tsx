@@ -64,7 +64,7 @@ export default function App() {
           <p>I have looked closely at the
 Drivamo platform and at what AAER is building: I mapped my background to your work on simulator-based driver assessment, scoring and training. These are ideas I’d like to explore with you. They are not claims of prior simulator experience.</p>
           <div className="cards">{helpIdeas.map((i) => <div className="card" key={i.h}><h3>{i.h}</h3><p>{i.d}</p><p className="mute">{i.e}</p></div>)}</div>
-          <div className="row"><Ext href="https://aaeresearch.com/" cls="btn">Visit AAER</Ext><a className="btn p" href={`${import.meta.env.BASE_URL}Rishabh_Chaudhary_Cover_Letter.pdf`} download>Download cover letter</a></div></div></section>
+          <div className="row"><a className="btn p" href={`${import.meta.env.BASE_URL}Rishabh_Chaudhary_Cover_Letter.pdf`} download>Download cover letter</a></div></div></section>
 
         <section id="skills"><div className="wrap"><h2>Technical skills</h2><div className="cards">
           {skills.map(([h, t]) => <div className="card skill" key={h}><h3>{h}</h3><Tags list={t} /></div>)}
